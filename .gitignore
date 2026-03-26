@@ -1,0 +1,12 @@
+# Data (never commit datasets)
+data/
+
+# Artifacts
+models/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
